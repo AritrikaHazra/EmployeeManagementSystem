@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ani",
+            "request": "launch",
+            "mainClass": "employee.management.system.ani",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Remove_Employee",
+            "request": "launch",
+            "mainClass": "employee.management.system.Remove_Employee",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Update_Employee",
+            "request": "launch",
+            "mainClass": "employee.management.system.Update_Employee",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "View_Employee",
+            "request": "launch",
+            "mainClass": "employee.management.system.View_Employee",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Main_class",
+            "request": "launch",
+            "mainClass": "employee.management.system.Main_class",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "conn",
+            "request": "launch",
+            "mainClass": "employee.management.system.conn",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Splash",
+            "request": "launch",
+            "mainClass": "employee.management.system.Splash",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Login",
+            "request": "launch",
+            "mainClass": "employee.management.system.Login",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "AddEmployee",
+            "request": "launch",
+            "mainClass": "employee.management.system.AddEmployee",
+            "projectName": "P_db10b4a9"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
